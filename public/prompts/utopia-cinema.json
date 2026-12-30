@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "utopia-cinema-01-extreme-wide-shot-establishing",
+    "title": "Extreme wide shot (establishing)",
+    "description": "Shot size",
+    "prompt": "Extreme wide establishing shot, a lone woman in a wool coat on a rain-soaked city street at night barely visible as a small figure in a vast urban landscape, anamorphic 40mm, deep focus, neon reflections on wet asphalt, low-angle skyline, 2.39:1 cinemascope, cinematic still, film grain",
+    "coverUrl": "/prompts/covers/01-extreme-wide-shot-establishing.jpg",
+    "tags": [
+      "Shot size",
+      "establishing",
+      "landscape",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-02-wide-shot-full-body",
+    "title": "Wide shot (full body)",
+    "description": "Shot size",
+    "prompt": "Wide shot, full body, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 35mm lens, character centered in frame with negative space, sodium-vapor street lights, 2.39:1",
+    "coverUrl": "/prompts/covers/02-wide-shot-full-body.jpg",
+    "tags": [
+      "Shot size",
+      "wide",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-03-medium-shot",
+    "title": "Medium shot",
+    "description": "Shot size",
+    "prompt": "Medium shot from the waist up, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 50mm lens, eye-level camera, soft key light from a shop window, rim light from a passing car, 1.85:1",
+    "coverUrl": "/prompts/covers/03-medium-shot.jpg",
+    "tags": [
+      "Shot size",
+      "medium",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-04-close-up",
+    "title": "Close-up",
+    "description": "Shot size",
+    "prompt": "Close-up of the face, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 85mm lens, f/1.4, catchlights in the eyes, rain droplets on skin, bokeh of neon signs behind, 1.85:1",
+    "coverUrl": "/prompts/covers/04-close-up.jpg",
+    "tags": [
+      "Shot size",
+      "close-up",
+      "portrait",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-05-extreme-close-up-detail",
+    "title": "Extreme close-up (detail)",
+    "description": "Shot size",
+    "prompt": "Extreme close-up insert shot of a hand holding a wet train ticket, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 100mm macro lens, razor-thin depth of field, dramatic side light",
+    "coverUrl": "/prompts/covers/05-extreme-close-up-detail.jpg",
+    "tags": [
+      "Shot size",
+      "macro",
+      "insert",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-06-over-the-shoulder",
+    "title": "Over-the-shoulder",
+    "description": "Shot size",
+    "prompt": "Over-the-shoulder shot of two people talking under an umbrella, foreground shoulder out of focus, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 50mm lens, warm practical light, 1.85:1",
+    "coverUrl": "/prompts/covers/06-over-the-shoulder.jpg",
+    "tags": [
+      "Shot size",
+      "dialogue",
+      "OTS",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-07-two-shot",
+    "title": "Two-shot",
+    "description": "Shot size",
+    "prompt": "Two-shot, two characters facing each other in profile in a diner booth at night, window light with rain streaks, 40mm lens, balanced composition, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/07-two-shot.jpg",
+    "tags": [
+      "Shot size",
+      "dialogue",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-08-point-of-view-pov",
+    "title": "Point of view (POV)",
+    "description": "Shot size",
+    "prompt": "First-person point-of-view shot looking down a rainy alley, hands slightly visible at the bottom of the frame, handheld feel, 24mm lens, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/08-point-of-view-pov.jpg",
+    "tags": [
+      "Shot size",
+      "POV",
+      "subjective",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-09-low-angle-heroic",
+    "title": "Low angle (heroic)",
+    "description": "Camera angle",
+    "prompt": "Low-angle shot looking up at a lone woman in a wool coat on a rain-soaked city street at night, imposing and heroic, 24mm lens, wet pavement in the foreground, dramatic sky, 2.39:1, cinematic still, film grain",
+    "coverUrl": "/prompts/covers/09-low-angle-heroic.jpg",
+    "tags": [
+      "Camera angle",
+      "angle",
+      "low angle",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-10-high-angle-vulnerable",
+    "title": "High angle (vulnerable)",
+    "description": "Camera angle",
+    "prompt": "High-angle shot looking down at a lone woman in a wool coat on a rain-soaked city street at night, small and vulnerable in the frame, 35mm lens, puddles reflecting neon, 2.39:1, cinematic still, film grain",
+    "coverUrl": "/prompts/covers/10-high-angle-vulnerable.jpg",
+    "tags": [
+      "Camera angle",
+      "angle",
+      "high angle",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-11-top-down-bird-s-eye",
+    "title": "Top-down (bird's eye)",
+    "description": "Camera angle",
+    "prompt": "Top-down bird's-eye view of a crossroads at night with a single umbrella crossing, geometric composition, long shadows from street lights, wet asphalt, 2.39:1, cinematic still",
+    "coverUrl": "/prompts/covers/11-top-down-bird-s-eye.jpg",
+    "tags": [
+      "Camera angle",
+      "angle",
+      "overhead",
+      "drone",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-12-dutch-angle-tension",
+    "title": "Dutch angle (tension)",
+    "description": "Camera angle",
+    "prompt": "Dutch angle tilted 20 degrees, a lone woman in a wool coat on a rain-soaked city street at night glancing over her shoulder, unease and tension, 28mm lens, harsh green fluorescent light, 2.39:1, cinematic still, film grain",
+    "coverUrl": "/prompts/covers/12-dutch-angle-tension.jpg",
+    "tags": [
+      "Camera angle",
+      "angle",
+      "dutch",
+      "thriller",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-13-rembrandt-lighting",
+    "title": "Rembrandt lighting",
+    "description": "Lighting",
+    "prompt": "Portrait with classic Rembrandt lighting, single key light at 45 degrees creating a triangle of light on the shadow cheek, dark background, 85mm lens, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/13-rembrandt-lighting.jpg",
+    "tags": [
+      "Lighting",
+      "portrait",
+      "key light",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-14-golden-hour-backlight",
+    "title": "Golden hour backlight",
+    "description": "Lighting",
+    "prompt": "Golden hour backlight, sun low behind the subject creating a warm halo on the hair, lens flare, dust in the air, 85mm f/2, a woman on a country road, cinematic still, film grain, 2.39:1",
+    "coverUrl": "/prompts/covers/14-golden-hour-backlight.jpg",
+    "tags": [
+      "Lighting",
+      "golden hour",
+      "backlight",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-15-blue-hour-neon-noir",
+    "title": "Blue hour / neon noir",
+    "description": "Lighting",
+    "prompt": "Blue hour neon noir, cyan and magenta neon signs as the only light sources, deep blacks, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 35mm lens, 2.39:1",
+    "coverUrl": "/prompts/covers/15-blue-hour-neon-noir.jpg",
+    "tags": [
+      "Lighting",
+      "neon",
+      "noir",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-16-low-key-chiaroscuro",
+    "title": "Low-key chiaroscuro",
+    "description": "Lighting",
+    "prompt": "Low-key chiaroscuro, a single hard light slicing through venetian blinds across the face, deep shadows, black background, 50mm lens, a man in a dark office at night, cinematic still, film grain, 1.85:1",
+    "coverUrl": "/prompts/covers/16-low-key-chiaroscuro.jpg",
+    "tags": [
+      "Lighting",
+      "low key",
+      "drama",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-17-high-key-soft-daylight",
+    "title": "High-key soft daylight",
+    "description": "Lighting",
+    "prompt": "High-key soft daylight, big diffused window light, white walls, airy and clean, minimal shadows, 50mm lens, a woman laughing in a bright kitchen, cinematic still, 16:9",
+    "coverUrl": "/prompts/covers/17-high-key-soft-daylight.jpg",
+    "tags": [
+      "Lighting",
+      "high key",
+      "commercial",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-18-practical-lights-only",
+    "title": "Practical lights only",
+    "description": "Lighting",
+    "prompt": "Lit only by practical lights in frame: a bedside lamp and a phone screen, warm tungsten against cool blue, natural falloff, 40mm lens, a teenager reading in bed at night, cinematic still, film grain, 1.85:1",
+    "coverUrl": "/prompts/covers/18-practical-lights-only.jpg",
+    "tags": [
+      "Lighting",
+      "practicals",
+      "naturalism",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-19-silhouette-against-window",
+    "title": "Silhouette against window",
+    "description": "Lighting",
+    "prompt": "Full silhouette of a figure standing at a large window at dusk, city lights outside, no fill light, strong contrast, 35mm lens, cinematic still, film grain, 2.39:1",
+    "coverUrl": "/prompts/covers/19-silhouette-against-window.jpg",
+    "tags": [
+      "Lighting",
+      "silhouette",
+      "contre-jour",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-20-kodak-vision3-500t-night",
+    "title": "Kodak Vision3 500T (night)",
+    "description": "Film look",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, shot on 35mm Kodak Vision3 500T, tungsten balanced, halation around highlights, visible grain, slightly lifted blacks, 2.39:1",
+    "coverUrl": "/prompts/covers/20-kodak-vision3-500t-night.jpg",
+    "tags": [
+      "Film look",
+      "film stock",
+      "35mm",
+      "tungsten",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-21-bleach-bypass-gritty",
+    "title": "Bleach bypass (gritty)",
+    "description": "Film look",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, bleach bypass look, desaturated colors, high contrast, silver retention, gritty texture, 1.85:1",
+    "coverUrl": "/prompts/covers/21-bleach-bypass-gritty.jpg",
+    "tags": [
+      "Film look",
+      "film stock",
+      "bleach bypass",
+      "desaturated",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-22-teal-and-orange-blockbuster",
+    "title": "Teal and orange (blockbuster)",
+    "description": "Film look",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, teal and orange color grade, warm skin tones against cool backgrounds, glossy blockbuster look, anamorphic lens flares, 2.39:1",
+    "coverUrl": "/prompts/covers/22-teal-and-orange-blockbuster.jpg",
+    "tags": [
+      "Film look",
+      "color grade",
+      "teal orange",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-23-vintage-16mm-documentary",
+    "title": "Vintage 16mm documentary",
+    "description": "Film look",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, shot on vintage 16mm film, heavy grain, soft focus, muted colors, slight gate weave, 4:3 aspect ratio, 1970s documentary look",
+    "coverUrl": "/prompts/covers/23-vintage-16mm-documentary.jpg",
+    "tags": [
+      "Film look",
+      "film stock",
+      "16mm",
+      "documentary",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-24-black-and-white-tri-x",
+    "title": "Black and white (Tri-X)",
+    "description": "Film look",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, black and white, Kodak Tri-X 400 look, rich grain, deep blacks, bright specular highlights, 1.85:1",
+    "coverUrl": "/prompts/covers/24-black-and-white-tri-x.jpg",
+    "tags": [
+      "Film look",
+      "film stock",
+      "black and white",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-25-pastel-daylight-wes-anderson-style-symmetry",
+    "title": "Pastel daylight (Wes Anderson style symmetry)",
+    "description": "Film look",
+    "prompt": "Perfectly symmetrical frontal composition, pastel color palette, flat even daylight, meticulous production design, a girl in a yellow raincoat standing in the center of a pink hotel corridor, 40mm lens, cinematic still, 2.39:1",
+    "coverUrl": "/prompts/covers/25-pastel-daylight-wes-anderson-style-symmetry.jpg",
+    "tags": [
+      "Film look",
+      "color grade",
+      "pastel",
+      "symmetry",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-26-anamorphic-2x-oval-bokeh-flares",
+    "title": "Anamorphic 2x (oval bokeh, flares)",
+    "description": "Lens",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, shot with a 2x anamorphic lens, oval bokeh, horizontal blue lens flares, slight barrel distortion at the edges, 2.39:1",
+    "coverUrl": "/prompts/covers/26-anamorphic-2x-oval-bokeh-flares.jpg",
+    "tags": [
+      "Lens",
+      "anamorphic",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-27-wide-18mm-distortion-immersion",
+    "title": "Wide 18mm (distortion, immersion)",
+    "description": "Lens",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, ultra wide 18mm lens, exaggerated perspective, foreground very close to camera, immersive, 2.39:1",
+    "coverUrl": "/prompts/covers/27-wide-18mm-distortion-immersion.jpg",
+    "tags": [
+      "Lens",
+      "wide angle",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-28-telephoto-200mm-compression",
+    "title": "Telephoto 200mm (compression)",
+    "description": "Lens",
+    "prompt": "a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 200mm telephoto lens, compressed perspective, background stacked and blurred, subject isolated in a crowd, 2.39:1",
+    "coverUrl": "/prompts/covers/28-telephoto-200mm-compression.jpg",
+    "tags": [
+      "Lens",
+      "telephoto",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-29-slow-dolly-in",
+    "title": "Slow dolly-in",
+    "description": "Camera move",
+    "prompt": "Slow dolly-in toward the subject's face, steady and smooth, tension builds, shallow depth of field, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark, 5 seconds",
+    "coverUrl": "/prompts/covers/29-slow-dolly-in.jpg",
+    "tags": [
+      "Camera move",
+      "video",
+      "dolly",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-30-handheld-tracking-shot",
+    "title": "Handheld tracking shot",
+    "description": "Camera move",
+    "prompt": "Handheld tracking shot following the subject from behind through a crowded night market, subtle shake, energetic, 28mm lens, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/30-handheld-tracking-shot.jpg",
+    "tags": [
+      "Camera move",
+      "video",
+      "handheld",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-31-orbit-arc-around-subject",
+    "title": "Orbit / arc around subject",
+    "description": "Camera move",
+    "prompt": "Smooth 180-degree orbit around the subject standing still in the rain, background lights sweeping past, 50mm lens, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/31-orbit-arc-around-subject.jpg",
+    "tags": [
+      "Camera move",
+      "video",
+      "orbit",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-32-crane-up-reveal",
+    "title": "Crane up reveal",
+    "description": "Camera move",
+    "prompt": "Crane shot starting on the subject and rising up to reveal the whole city skyline at night, epic reveal, 24mm lens, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/32-crane-up-reveal.jpg",
+    "tags": [
+      "Camera move",
+      "video",
+      "crane",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-33-rack-focus",
+    "title": "Rack focus",
+    "description": "Camera move",
+    "prompt": "Static shot with a rack focus from a rain-streaked window in the foreground to the subject's face behind it, 85mm lens, f/1.8, a lone woman in a wool coat on a rain-soaked city street at night, photorealistic, cinematic still, film grain, shallow depth of field, no text, no watermark",
+    "coverUrl": "/prompts/covers/33-rack-focus.jpg",
+    "tags": [
+      "Camera move",
+      "video",
+      "focus",
+      "insert",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-15",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-34-fpv-drone-dive",
+    "title": "FPV drone dive",
+    "description": "Camera move",
+    "prompt": "FPV drone shot, 6 seconds: the camera starts above a foggy pine ridge, dives fast and steady down the cliff face, skims a mountain river and pulls up toward a lone red canoe. Wide-angle lens, slight barrel distortion, overcast soft light, water spray hitting the lens, one continuous flight path, no cuts.",
+    "preview": "Communities treat FPV as a preset-like move: name it explicitly, give a start point high above, a target below, a speed word and a single continuous path. Naming the rig (FPV drone) beats vague words like dynamic or epic.\n\nWorks best on: kling, veo, seedance, higgsfield, runway",
+    "coverUrl": "/prompts/covers/34-fpv-drone-dive.jpg",
+    "tags": [
+      "Camera move",
+      "fpv drone",
+      "dive",
+      "wide angle",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-35-whip-pan-between-subjects",
+    "title": "Whip pan between subjects",
+    "description": "Camera move",
+    "prompt": "Medium shot of a bartender polishing a glass in a dim copper-lit bar. At second 2 the camera whip pans right in a third of a second, heavy horizontal motion blur, and settles on a woman in a green coat at the far end raising her hand. 5-second clip, 35mm lens, warm tungsten practicals.",
+    "preview": "A whip pan is written as a fast lateral pan with explicit motion blur and a clear A-to-B target; giving it a fraction-of-a-second duration and a settle at the end keeps the model from producing a slow drift.\n\nWorks best on: kling, veo, runway, seedance",
+    "coverUrl": "/prompts/covers/35-whip-pan-between-subjects.jpg",
+    "tags": [
+      "Camera move",
+      "whip pan",
+      "motion blur",
+      "transition",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-36-hyperlapse-city-walk",
+    "title": "Hyperlapse city walk",
+    "description": "Camera move",
+    "prompt": "Hyperlapse, 8 seconds: the camera glides forward at walking height through a rain-wet pedestrian street toward a stone clock tower that stays locked in frame center. Pedestrians and umbrellas streak past as blurred trails, clouds race overhead, dusk falls and shop signs switch on. Wide lens, stabilized, no camera shake.",
+    "preview": "Hyperlapse and timelapse work when the prompt states the temporal transformation (what changes over compressed time) plus a steady forward camera path; fixing the anchor (a building, a landmark) prevents the scene from morphing.\n\nWorks best on: kling, veo, higgsfield, seedance",
+    "coverUrl": "/prompts/covers/36-hyperlapse-city-walk.jpg",
+    "tags": [
+      "Camera move",
+      "hyperlapse",
+      "timelapse",
+      "time compression",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-37-snorricam-body-mount-shot",
+    "title": "Snorricam body-mount shot",
+    "description": "Camera move",
+    "prompt": "Snorricam body-mount shot, 6 seconds: a sweating courier in a yellow jacket faces the camera, his upper body locked rigid in frame center while the night street, neon shopfronts and passing cars lurch and sway behind him as he runs. Wide 18mm lens, sodium-vapor streetlights, mild handheld vibration transferred from his steps.",
+    "preview": "Body-mounted (snorricam) shots are described by locking the subject to the frame while the background moves; saying explicitly that the face stays fixed and the world swings around it is what triggers the effect.\n\nWorks best on: higgsfield, kling, seedance",
+    "coverUrl": "/prompts/covers/37-snorricam-body-mount-shot.jpg",
+    "tags": [
+      "Camera move",
+      "snorricam",
+      "body mount",
+      "subject locked",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-38-push-in-through-doorway",
+    "title": "Push-in through doorway",
+    "description": "Camera move",
+    "prompt": "Slow dolly push-in over 7 seconds from a dark hallway through an open oak doorway into a sunlit kitchen, where an elderly man in a blue apron kneads dough at a wooden table. The doorframe edges slide out of frame as we enter. 40mm lens, shallow depth of field, morning window light with drifting flour dust.",
+    "preview": "Frame-within-frame reveals are prompted as a slow dolly through a threshold with a described reveal at the end; describing what is progressively uncovered works better than stacking movement verbs.\n\nWorks best on: veo, kling, runway, sora",
+    "coverUrl": "/prompts/covers/38-push-in-through-doorway.jpg",
+    "tags": [
+      "Camera move",
+      "push in",
+      "doorway reveal",
+      "frame within frame",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-39-tilt-up-reveal",
+    "title": "Tilt-up reveal",
+    "description": "Camera move",
+    "prompt": "The camera starts on mud-caked boots on a cracked desert road, then tilts up slowly over 5 seconds along a woman's dusty leather coat to reveal her face under a wide-brimmed hat, squinting at the horizon. Low camera height, 50mm lens, harsh midday sun, heat shimmer, the camera stays on a fixed tripod axis.",
+    "preview": "Tilt reveals are written as a start frame (detail) and an end frame (full subject) on a fixed axis; naming both endpoints and a speed gives the model a reproducible arc instead of random drift.\n\nWorks best on: kling, veo, hailuo, runway",
+    "coverUrl": "/prompts/covers/39-tilt-up-reveal.jpg",
+    "tags": [
+      "Camera move",
+      "tilt up",
+      "reveal",
+      "start end frame",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-40-steadicam-follow-behind",
+    "title": "Steadicam follow behind",
+    "description": "Camera move",
+    "prompt": "Steadicam following shot, 8 seconds: the camera glides smoothly behind a nurse in teal scrubs walking briskly down a long hospital corridor, matching her pace at a constant two-meter distance. Fluorescent ceiling panels pass overhead in rhythm, doors slide open ahead of her. 32mm lens, eye level, no handheld shake.",
+    "preview": "Following shots stay grounded when the prompt binds camera speed to subject speed ('camera follows, matching her pace') and names a stabilized rig; separate subject motion and camera motion into two clear phrases.\n\nWorks best on: kling, veo, runway, sora",
+    "coverUrl": "/prompts/covers/40-steadicam-follow-behind.jpg",
+    "tags": [
+      "Camera move",
+      "steadicam",
+      "follow shot",
+      "tracking",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-41-crash-zoom-to-eyes",
+    "title": "Crash zoom to eyes",
+    "description": "Camera move",
+    "prompt": "Static wide shot of a chess player in a dim tournament hall, holding for 2 seconds, then a crash zoom snaps in under half a second to an extreme close-up of his eyes as he spots the winning move. 5-second clip, telephoto compression at the end, single overhead lamp, deep shadows.",
+    "preview": "Crash zooms are asked for as a sudden, very fast optical zoom onto a small target (eyes, an object) with the camera body static; adding a beat of stillness before the snap makes the timing legible to the model.\n\nWorks best on: higgsfield, kling, runway, seedance",
+    "coverUrl": "/prompts/covers/41-crash-zoom-to-eyes.jpg",
+    "tags": [
+      "Camera move",
+      "crash zoom",
+      "snap zoom",
+      "extreme close-up",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-42-match-cut-on-shape",
+    "title": "Match cut on shape",
+    "description": "Transition",
+    "prompt": "Match cut, 6 seconds: extreme close-up of a round coffee cup ring on a wooden desk, the camera pushes in slowly until the circle fills the frame, then the circle becomes the full moon over a quiet lake and the camera keeps pushing forward. Continuous motion, same warm-to-cool color shift, soft whoosh on the transition.",
+    "preview": "With first/last-frame tools, a match cut is prompted by naming the shared shape between the two endpoints and describing the push-in that carries one object into the other; the two frames set the endpoints, the prompt defines the journey.\n\nWorks best on: veo, kling, luma, runway",
+    "coverUrl": "/prompts/covers/42-match-cut-on-shape.jpg",
+    "tags": [
+      "Transition",
+      "match cut",
+      "first last frame",
+      "push in",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-43-seamless-morph-transition",
+    "title": "Seamless morph transition",
+    "description": "Transition",
+    "prompt": "One continuous shot, 8 seconds: a paper sketch of a sneaker on a drafting table gradually gains volume and texture, pencil lines thickening into stitched canvas and rubber, until a real white sneaker sits on the same table under the same desk lamp. Locked-off camera, 50mm, warm tungsten key, no cuts.",
+    "preview": "Morphs work when the two states share lighting, framing and scale; the prompt should say what physically transforms into what and give a reason (time passing, material change) rather than 'transition to'.\n\nWorks best on: veo, kling, seedance, luma",
+    "coverUrl": "/prompts/covers/43-seamless-morph-transition.jpg",
+    "tags": [
+      "Transition",
+      "morph",
+      "seamless transition",
+      "transformation",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-44-invisible-cut-via-occlusion",
+    "title": "Invisible cut via occlusion",
+    "description": "Transition",
+    "prompt": "5-second clip: a waiter carrying a tall silver tray walks left to right and passes directly in front of the lens, briefly filling the frame with black at the final second. Medium shot of a candlelit restaurant table before the wipe, 35mm lens, warm amber practicals, gentle handheld sway.",
+    "preview": "Because clip boundaries are the weakest point, filmmakers hide cuts under a whip, a foreground wipe or a dark frame: end clip A with an object crossing the lens and start clip B with the same object clearing, then chain with last-frame extension.\n\nWorks best on: kling, runway, veo, sora",
+    "coverUrl": "/prompts/covers/44-invisible-cut-via-occlusion.jpg",
+    "tags": [
+      "Transition",
+      "invisible cut",
+      "foreground wipe",
+      "clip chaining",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-45-single-speaker-lip-sync-line",
+    "title": "Single-speaker lip-sync line",
+    "description": "Dialogue & audio",
+    "prompt": "Medium close-up, a middle-aged mechanic in oil-stained overalls leans on a truck hood and says calmly, \"She'll run, but not tonight.\" Audio: his voice clear and close, a wrench dropping on concrete, faint radio in the garage. Soft overhead fluorescent light, 50mm lens, subtle handheld. No subtitles, no captions. 6 seconds.",
+    "preview": "Native-audio models sync best with one speaker, one short quoted line, a delivery adverb and an explicit 'no subtitles'; lines under 5 seconds and audio cues in the first half of the prompt give the highest hit rate.\n\nWorks best on: veo, sora, kling, seedance",
+    "coverUrl": "/prompts/covers/45-single-speaker-lip-sync-line.jpg",
+    "tags": [
+      "Dialogue & audio",
+      "lip sync",
+      "dialogue",
+      "no subtitles",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-46-two-character-turn-taking",
+    "title": "Two-character turn-taking",
+    "description": "Dialogue & audio",
+    "prompt": "Two-shot at a rain-streaked bus stop, 8 seconds. The woman in the red raincoat speaks first, softly: \"You came back.\" She pauses; the tall man with the grey beard replies, hoarse: \"I never left.\" Audio: rain on the shelter roof, a distant bus hissing. 40mm lens, sodium streetlight, no subtitles.",
+    "preview": "Multi-character dialogue drops in accuracy, so prompts label each speaker with a unique visual tag, state who speaks first and who answers, and keep each line to a few words so both fit the clip.\n\nWorks best on: veo, kling, sora",
+    "coverUrl": "/prompts/covers/46-two-character-turn-taking.jpg",
+    "tags": [
+      "Dialogue & audio",
+      "dialogue",
+      "two shot",
+      "turn taking",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-47-layered-sound-design-lines",
+    "title": "Layered sound design lines",
+    "description": "Dialogue & audio",
+    "prompt": "Wide shot of a lighthouse keeper opening a heavy iron door onto a storm, 8 seconds, slow push-in. SFX: as the door swings open, wind roars in and rain lashes the stone floor; the door clangs shut at the end. Ambient: distant foghorn, waves crashing far below. No music, no dialogue. Cold blue moonlight, 24mm lens.",
+    "preview": "Dedicated SFX and Ambient lines, bound to on-screen actions with 'as' or 'when', give audio models a hierarchy; communities cap it at three or four layers and use spatial words (distant, close, echoing) to mix them.\n\nWorks best on: veo, sora, seedance, kling",
+    "coverUrl": "/prompts/covers/47-layered-sound-design-lines.jpg",
+    "tags": [
+      "Dialogue & audio",
+      "sound design",
+      "sfx",
+      "ambient",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-48-ugc-selfie-testimonial",
+    "title": "UGC selfie testimonial",
+    "description": "Commercial",
+    "prompt": "Vertical 9:16 selfie video, 8 seconds, handheld phone camera at arm's length, slight shake. A woman in her thirties with curly hair sits at a kitchen table in soft window light, holds up a small green bottle and says brightly, \"Okay, I did not expect this to work.\" Audio: her natural voice, a kettle in the background. No subtitles.",
+    "preview": "UGC ads are prompted as deliberately imperfect: phone-selfie framing, natural home light, slight handheld shake, a hook line spoken to camera in the first two seconds and the product held in the other hand.\n\nWorks best on: veo, sora, seedance, kling",
+    "coverUrl": "/prompts/covers/48-ugc-selfie-testimonial.jpg",
+    "tags": [
+      "Commercial",
+      "ugc",
+      "selfie",
+      "talking head",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-49-product-hero-turntable",
+    "title": "Product hero turntable",
+    "description": "Commercial",
+    "prompt": "Product hero shot, 6 seconds: a matte-black wireless headphone set on a glossy dark surface completes a slow 180-degree turntable rotation while a thin teal-to-amber light sweep travels across the earcups. Camera static, 85mm macro lens, shallow depth of field, studio black background, subtle reflection. Product shape stays rigid, no deformation, no flicker.",
+    "preview": "Hero product shots lock the object's geometry and let a controlled rotation plus a traveling light do the reveal; repeating 'no deformation, no flicker' as a fidelity guard is common practice on Seedance, Veo and Kling.\n\nWorks best on: seedance, veo, kling, runway",
+    "coverUrl": "/prompts/covers/49-product-hero-turntable.jpg",
+    "tags": [
+      "Commercial",
+      "product hero",
+      "turntable",
+      "light sweep",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-50-beverage-macro-splash",
+    "title": "Beverage macro splash",
+    "description": "Commercial",
+    "prompt": "Macro slow-motion, 5 seconds: three ice cubes drop into a tall glass of sparkling orange soda, a crown splash rising and falling as one continuous liquid body, bubbles racing up the glass. 100mm macro lens, glass locked in center frame, hard backlight glowing through the liquid, condensation beads sharp at f/2.8. Audio: a bright fizz and clink.",
+    "preview": "Liquid shots are treated as a single continuous body in slow motion with a locked container, macro framing and backlight through the liquid; describing surface tension and droplets avoids ghosting and popping artifacts.\n\nWorks best on: seedance, veo, kling",
+    "coverUrl": "/prompts/covers/50-beverage-macro-splash.jpg",
+    "tags": [
+      "Commercial",
+      "macro",
+      "liquid splash",
+      "slow motion",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-51-fashion-editorial-slow-push",
+    "title": "Fashion editorial slow push",
+    "description": "Commercial",
+    "prompt": "Fashion editorial, 8 seconds: a tall model in a flowing rust-orange silk gown stands motionless on a windswept salt flat at golden hour, fabric streaming to the right. Slow dolly push-in from full shot to medium, 85mm lens, strong backlit rim on hair and silk, warm haze, medium-format film grain. No dialogue, soft wind audio.",
+    "preview": "Fashion clips keep the model nearly still and let wind, fabric and a slow dolly supply the motion; rim light on hair and cloth plus a film-stock reference gives the editorial look without naming any magazine.\n\nWorks best on: veo, kling, runway, sora",
+    "coverUrl": "/prompts/covers/51-fashion-editorial-slow-push.jpg",
+    "tags": [
+      "Commercial",
+      "fashion",
+      "editorial",
+      "golden hour",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-52-car-commercial-low-tracking",
+    "title": "Car commercial low tracking",
+    "description": "Commercial",
+    "prompt": "Car commercial, 8 seconds: low-angle side tracking shot at wheel height matching the speed of a dark-grey coupe on a wet coastal road at dusk. 0-4s the camera holds beside the front wheel with spray catching the headlights, 4-8s it drifts back to a rear three-quarter as the car pulls ahead. 35mm lens, cool blue sky with warm horizon, body panels rigid.",
+    "preview": "Automotive shots use a low side-tracking camera matching the car's speed, a highlight line raking the body, and a beat structure (approach, pass, reveal); locking body geometry keeps panels from warping.\n\nWorks best on: veo, kling, seedance, runway",
+    "coverUrl": "/prompts/covers/52-car-commercial-low-tracking.jpg",
+    "tags": [
+      "Commercial",
+      "car commercial",
+      "tracking",
+      "low angle",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-53-reusable-character-description-block",
+    "title": "Reusable character description block",
+    "description": "Character",
+    "prompt": "CHARACTER: Mara, 34, short silver-blonde hair with an undercut, grey eyes, pale freckled skin, athletic build, small scar through her left eyebrow, worn navy denim jacket over a white tee, brass ring on her right thumb. SCENE: Mara leans against a rusted pickup at a desert gas station, medium shot, 50mm, late afternoon sun, dust in the air.",
+    "preview": "Consistency across generations depends on a fixed 'character sheet' of identical keywords (age, hair, eyes, skin, build, signature outfit, distinguishing mark) pasted verbatim at the start of every prompt, never paraphrased.\n\nWorks best on: midjourney, flux, nano banana, gpt-image, kling",
+    "coverUrl": "/prompts/covers/53-reusable-character-description-block.jpg",
+    "tags": [
+      "Character",
+      "character sheet",
+      "consistency",
+      "keywords",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-54-same-character-across-shots",
+    "title": "Same character across shots",
+    "description": "Character",
+    "prompt": "Character: Theo, a stocky baker in his fifties, bald, grey stubble, round glasses, flour-dusted green apron. Shot 1 (0-4s): medium shot, Theo pulls a tray of loaves from a brick oven, warm firelight. Shot 2 (4-8s): close-up, Theo taps a crust and smiles, same green apron and glasses, same oven light. 35mm lens.",
+    "preview": "For multi-shot video, guides advise anchoring the character with a unique label at the top, avoiding pronouns, and repeating the exact same descriptor in each numbered shot so identity survives the cut.\n\nWorks best on: kling, seedance, veo, wan",
+    "coverUrl": "/prompts/covers/54-same-character-across-shots.jpg",
+    "tags": [
+      "Character",
+      "multi-shot",
+      "character consistency",
+      "labels",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-55-reference-driven-scene-only-prompt",
+    "title": "Reference-driven, scene-only prompt",
+    "description": "Character",
+    "prompt": "Using the attached reference for the character: she walks slowly through a flooded subway tunnel, ankle-deep in water, holding a flickering flashlight. Wide shot pulling back ahead of her, 24mm lens, single beam of light cutting through mist, cold green-grey tones, dripping water audio. 6 seconds. Keep the reference face, hair and outfit unchanged.",
+    "preview": "When a character reference image or tag is attached, official Runway and Veo guidance is to stop describing the face in text and only describe scene, action and light; contradicting the reference in words causes drift.\n\nWorks best on: runway, veo, kling, hailuo",
+    "coverUrl": "/prompts/covers/55-reference-driven-scene-only-prompt.jpg",
+    "tags": [
+      "Character",
+      "reference image",
+      "ingredients",
+      "consistency",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-56-sci-fi-hard-surface-realism",
+    "title": "Sci-fi hard-surface realism",
+    "description": "Genre look",
+    "prompt": "Interior of a cargo airlock, slow push-in, 6 seconds: an engineer in a scuffed orange pressure suit checks a wall console. Brushed titanium panels with visible seams, worn yellow warning decals, amber strip lights and a cold white key from a porthole, volumetric dust. 32mm anamorphic lens, film grain, grounded realism. Ambient: low ventilation hum.",
+    "preview": "Hard-surface sci-fi holds up when the prompt names materials (brushed titanium, panel seams, decals), practical light sources inside the set and a cinema-camera aesthetic, and asks for grounded physics instead of 'futuristic'.\n\nWorks best on: veo, kling, seedance, sora",
+    "coverUrl": "/prompts/covers/56-sci-fi-hard-surface-realism.jpg",
+    "tags": [
+      "Genre look",
+      "sci-fi",
+      "hard surface",
+      "practical lights",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-57-found-footage-cctv-horror",
+    "title": "Found-footage CCTV horror",
+    "description": "Genre look",
+    "prompt": "Fixed security-camera footage, 8 seconds, high corner angle looking down an empty motel corridor. Grainy low-light IR grey-green image, heavy compression blocking, fisheye edge distortion, timestamp burn-in top left. At second 5 a door at the far end opens by itself and nothing comes out. Audio: HVAC hum, a single distant knock. No music, no cinematic polish.",
+    "preview": "Found-footage reads as real when artifacts are requested as features: locked security angle, timestamp burn-in, IR grey-green tint, compression noise, dropped frames, and restraint (a subtle wrongness, no gore, no polish).\n\nWorks best on: veo, kling, sora, seedance",
+    "coverUrl": "/prompts/covers/57-found-footage-cctv-horror.jpg",
+    "tags": [
+      "Genre look",
+      "found footage",
+      "cctv",
+      "horror",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-58-90s-vhs-camcorder",
+    "title": "90s VHS camcorder",
+    "description": "Genre look",
+    "prompt": "Home-video camcorder footage, 4:3, 6 seconds: a kid in an oversized purple windbreaker rides a bike in circles on a suburban driveway at dusk. Handheld by a parent, autofocus hunting, soft smeared detail, chroma bleed on the red garage door, tracking lines rolling at the bottom, orange date stamp in the corner. Audio: tape hiss, faint laughter.",
+    "preview": "The camcorder look is triggered by naming the medium and its defects (tracking lines, chroma bleed, 4:3, date stamp, auto-focus hunting) plus a handheld operator; communities pair it with mundane subjects for authenticity.\n\nWorks best on: veo, kling, sora, midjourney",
+    "coverUrl": "/prompts/covers/58-90s-vhs-camcorder.jpg",
+    "tags": [
+      "Genre look",
+      "vhs",
+      "camcorder",
+      "analog",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-59-film-noir-venetian-shadows",
+    "title": "Film noir venetian shadows",
+    "description": "Genre look",
+    "prompt": "Black-and-white film still: a detective in a rumpled trench coat sits behind a desk in a dark office, hard light through venetian blinds cutting diagonal slats across his face and the wall, cigarette smoke curling in the beam. Low angle, 40mm lens, deep crushed blacks, high contrast, 1940s film grain, rain streaks on the window behind him.",
+    "preview": "Noir is built from lighting language rather than the word 'noir' alone: hard single key, venetian-blind slats, cigarette smoke as a volumetric, deep blacks, and a slow deliberate camera keep the model from producing generic black-and-white.\n\nWorks best on: midjourney, flux, nano banana, gpt-image",
+    "coverUrl": "/prompts/covers/59-film-noir-venetian-shadows.jpg",
+    "tags": [
+      "Genre look",
+      "noir",
+      "chiaroscuro",
+      "black and white",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-60-dusty-western-standoff",
+    "title": "Dusty western standoff",
+    "description": "Genre look",
+    "prompt": "Extreme wide shot, 8 seconds, static: two silhouetted riders face each other on a sun-bleached main street of weathered timber storefronts, heat shimmer rising, dust blowing left to right. Slow crash zoom at second 6 to a close-up of a gloved hand hovering over a holster. 200mm telephoto compression, harsh noon sun, warm desaturated grade, film grain. Audio: wind, a creaking sign.",
+    "preview": "Western looks come from harsh directional sun, heat haze, dust, warm desaturated grade, extreme wide-to-extreme-close contrast and long lenses; giving the model period textures (weathered wood, leather) beats naming a director.\n\nWorks best on: veo, kling, sora, midjourney",
+    "coverUrl": "/prompts/covers/60-dusty-western-standoff.jpg",
+    "tags": [
+      "Genre look",
+      "western",
+      "telephoto",
+      "heat haze",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-61-cyberpunk-rain-neon",
+    "title": "Cyberpunk rain neon",
+    "description": "Genre look",
+    "prompt": "Medium tracking shot, 6 seconds, following a courier in a translucent rain poncho through a narrow night market alley. Wet asphalt mirrors magenta and teal signage, steam from food stalls, rain streaks frozen by a fast shutter, no daylight, all light from practical neon. 28mm lens, slight handheld, cyan shadows and warm highlights. Ambient: rain, sizzling grills.",
+    "preview": "Cyberpunk is the most over-generated look, so specialists specify what makes it particular: wet surfaces reflecting named neon colors, a two-tone magenta and teal grade, practical signage as the only light, and rain streaks caught by high-speed shutter.\n\nWorks best on: kling, veo, seedance, midjourney",
+    "coverUrl": "/prompts/covers/61-cyberpunk-rain-neon.jpg",
+    "tags": [
+      "Genre look",
+      "cyberpunk",
+      "neon",
+      "rain",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-62-anime-cel-shaded-action",
+    "title": "Anime cel-shaded action",
+    "description": "Genre look",
+    "prompt": "2D anime cel animation, 6 seconds: a girl with a short teal bob and a black school blazer sprints across a rooftop at sunset, clean bold linework, flat cel colors, hand-painted sky background with stylized clouds, animated on twos with speed lines on the run. Low tracking camera following her, dramatic orange rim light, no photorealism, no 3D.",
+    "preview": "2D anime results improve when the prompt describes visible signatures (clean linework, flat color cels, painted backgrounds, limited frame rate, speed lines) instead of naming a studio, and keeps camera language simple.\n\nWorks best on: kling, hailuo, luma, midjourney",
+    "coverUrl": "/prompts/covers/62-anime-cel-shaded-action.jpg",
+    "tags": [
+      "Genre look",
+      "anime",
+      "cel shading",
+      "2d animation",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-63-claymation-stop-motion-judder",
+    "title": "Claymation stop-motion judder",
+    "description": "Genre look",
+    "prompt": "Claymation stop-motion, 6 seconds, animated on twos at 12 fps with visible judder: a round clay fox in a knitted scarf pours tea in a cardboard kitchen. Visible fingerprints and seams in the clay, felt textures, miniature set with macro shallow depth of field, warm desk-lamp practical light with shadows that flicker minutely between frames. Locked-off camera.",
+    "preview": "Stop-motion is sold by imperfection: stated low frame rate (12 fps, animated on twos), visible fingerprints and seams in the clay, a miniature set with macro depth of field, and practical lamp lighting whose shadows shift slightly between frames.\n\nWorks best on: veo, kling, runway, sora",
+    "coverUrl": "/prompts/covers/63-claymation-stop-motion-judder.jpg",
+    "tags": [
+      "Genre look",
+      "stop motion",
+      "claymation",
+      "low frame rate",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-64-watercolor-wash-animation",
+    "title": "Watercolor wash animation",
+    "description": "Genre look",
+    "prompt": "Hand-painted watercolor animation, 6 seconds: a fishing boat drifts across a misty lake at dawn, soft wet-on-wet color bleeds, visible cold-press paper grain, pigment pooling at the edges of the hull, loose wobbling outlines that re-form each frame. Slow pan right, muted blue and ochre palette, white paper left as highlights. No photorealism.",
+    "preview": "Painterly animation holds together when the prompt names the medium's physics (wet-on-wet bleeds, paper grain, pigment pooling at edges) and asks for the paint to move frame by frame rather than a filter over realistic footage.\n\nWorks best on: kling, luma, veo, midjourney",
+    "coverUrl": "/prompts/covers/64-watercolor-wash-animation.jpg",
+    "tags": [
+      "Genre look",
+      "watercolor",
+      "painterly",
+      "animation",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-65-six-part-video-prompt-formula",
+    "title": "Six-part video prompt formula",
+    "description": "Prompt structure",
+    "prompt": "Medium shot, slow dolly-in. Subject: a young violinist in a grey wool coat. Action: she tunes her instrument, breath fogging in the cold. Setting: an empty train platform at dawn, snow on the tracks. Camera: 50mm, shallow depth of field, eye level. Lighting: pale blue morning with a warm sodium lamp behind her. Style: quiet, naturalistic, fine film grain. 6 seconds.",
+    "preview": "Nearly every official guide converges on the same ordering, subject with details, action, setting, camera, lighting, style, written as full sentences with the most important element first; Veo suggests leading with the shot and camera.\n\nWorks best on: veo, kling, sora, runway, luma, wan",
+    "coverUrl": "/prompts/covers/65-six-part-video-prompt-formula.jpg",
+    "tags": [
+      "Prompt structure",
+      "prompt formula",
+      "ordering",
+      "front-loading",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-66-timestamped-multi-shot-script",
+    "title": "Timestamped multi-shot script",
+    "description": "Prompt structure",
+    "prompt": "Global style: 35mm film look, overcast soft light, muted greens, handheld documentary. [00:00-00:03] Wide shot, a girl in a yellow raincoat runs across a wet football pitch. [00:03-00:06] Cut to a low tracking shot beside her muddy boots splashing. [00:06-00:08] Close-up as she stops, grinning, rain on her face. Audio: rain, distant whistle.",
+    "preview": "Longer clips (8-15 s) on Veo 3.1, Kling 3 and Seedance accept a shot list with time brackets; each shot names its own framing, action and camera, and the global style sits once at the top so it is not re-described.\n\nWorks best on: veo, kling, seedance, wan",
+    "coverUrl": "/prompts/covers/66-timestamped-multi-shot-script.jpg",
+    "tags": [
+      "Prompt structure",
+      "multi-shot",
+      "timestamps",
+      "shot list",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-67-positive-phrasing-over-negatives",
+    "title": "Positive phrasing over negatives",
+    "description": "Prompt structure",
+    "prompt": "Wide static shot, 6 seconds: a completely empty cobblestone plaza at dawn, dry ground, clear sky, every window shuttered, a single pigeon landing in the center. Sharp focus throughout, steady locked-off camera, 24mm lens, cool pre-sunrise light. Negative field (only where supported): people, cars, text, watermark, blur, flicker.",
+    "preview": "Veo, Runway Gen-4, Seedance, Flux and Nano Banana all state that 'no X' in the main prompt is unreliable or unsupported; describe the wanted state instead ('an empty street') and reserve real exclusions for a dedicated negative field where one exists.\n\nWorks best on: veo, runway, seedance, flux, nano banana, wan, kling",
+    "coverUrl": "/prompts/covers/67-positive-phrasing-over-negatives.jpg",
+    "tags": [
+      "Prompt structure",
+      "negative prompt",
+      "positive phrasing",
+      "exclusions",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-68-weights-and-style-parameters",
+    "title": "Weights and style parameters",
+    "description": "Prompt structure",
+    "prompt": "Film still of a lighthouse keeper::2 on a storm-battered cliff, rain-soaked wool coat, lantern light on his face::1.5, sea spray::0.5, 35mm anamorphic, teal and amber grade, heavy grain --ar 21:9 --style raw --s 150 --chaos 10 --no text, watermark, cartoon",
+    "preview": "Image models with parameter syntax (Midjourney ::weights, --sref/--sw, --s, --chaos, --no; SD-family (term:1.3)) let you push one element without rewriting the prompt; guides warn to keep weights under about 1.5 to avoid artifacts and use them only after a base prompt works.\n\nWorks best on: midjourney, sdxl, flux",
+    "coverUrl": "/prompts/covers/68-weights-and-style-parameters.jpg",
+    "tags": [
+      "Prompt structure",
+      "weights",
+      "parameters",
+      "style raw",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-69-one-move-one-action-short",
+    "title": "One move, one action, short",
+    "description": "Prompt structure",
+    "prompt": "Close-up, slow push-in over 5 seconds: an old woman's hands thread a needle by a window, the thread finally slipping through at the last second. 85mm lens, soft north window light, shallow depth of field, static background. Nothing else happens; the camera performs only this one gentle push-in.",
+    "preview": "The most repeated community rule for 5-10 s clips: one camera move, one subject action, no scene changes, roughly 40-100 words; stacking moves or beats produces warping, and speed words are mandatory because models have no default tempo.\n\nWorks best on: runway, kling, veo, luma, hailuo",
+    "coverUrl": "/prompts/covers/69-one-move-one-action-short.jpg",
+    "tags": [
+      "Prompt structure",
+      "one move rule",
+      "prompt length",
+      "speed words",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-70-bracketed-camera-commands",
+    "title": "Bracketed camera commands",
+    "description": "Prompt structure",
+    "prompt": "[Push in, Tilt up] A young monk in saffron robes lights a row of butter lamps inside a stone temple, flames catching one by one, smoke rising into a shaft of morning light. Warm candle glow against cool stone, shallow depth of field, one continuous shot, 6 seconds. [Static shot] hold on his face at the end.",
+    "preview": "Hailuo Director accepts explicit bracket commands ([Push in], [Pan left], [Tracking shot]) placed before the description, up to three combined in one bracket for simultaneous moves and separate brackets for sequential ones; Seedance uses similar inline [VFX:] tags.\n\nWorks best on: hailuo, seedance",
+    "coverUrl": "/prompts/covers/70-bracketed-camera-commands.jpg",
+    "tags": [
+      "Prompt structure",
+      "bracket commands",
+      "hailuo director",
+      "inline tags",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-71-locked-off-image-to-video",
+    "title": "Locked-off image-to-video",
+    "description": "Scene type",
+    "prompt": "Image to video, 6 seconds: the camera is entirely motionless for the whole clip. Only the scene moves: steam rises from the coffee cup, the curtain sways once in a breeze, sunlight slowly brightens across the tabletop, and a cat's tail flicks at the edge of frame. Soft ambient room tone, no music.",
+    "preview": "Static camera is surprisingly hard in image-to-video; guides say to describe only the temporal changes (what moves in the scene), state that the camera is entirely motionless, and never re-describe what the input image already shows.\n\nWorks best on: runway, kling, wan, luma, hailuo",
+    "coverUrl": "/prompts/covers/71-locked-off-image-to-video.jpg",
+    "tags": [
+      "Scene type",
+      "image to video",
+      "static camera",
+      "scene motion",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "video"
+  },
+  {
+    "id": "utopia-cinema-72-quality-plus-color-anchor-lighting",
+    "title": "Quality plus color-anchor lighting",
+    "description": "Lighting",
+    "prompt": "Portrait of a ceramicist at her wheel in a small studio: soft north window light as key from camera left, warm tungsten lamp fill from the right, a thin cool rim from an open door behind her. Palette: clay terracotta, cream, walnut brown, slate blue. 50mm lens, f/2, medium shot, gentle film grain.",
+    "preview": "Instead of 'brightly lit', the Sora and Nano Banana guides ask for light quality and direction plus three to five named palette colors; the palette line is what keeps a multi-shot sequence graded consistently.\n\nWorks best on: sora, nano banana, gpt-image, flux, midjourney",
+    "coverUrl": "/prompts/covers/72-quality-plus-color-anchor-lighting.jpg",
+    "tags": [
+      "Lighting",
+      "color palette",
+      "three point",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  },
+  {
+    "id": "utopia-cinema-73-camera-and-stock-realism-stack",
+    "title": "Camera-and-stock realism stack",
+    "description": "Film look",
+    "prompt": "Documentary photograph of a night-shift ferry worker coiling rope on a wet steel deck, shot on a full-frame mirrorless with a 35mm f/1.4 at f/2, high ISO grain, tungsten deck lamps against a blue pre-dawn sky, rain droplets on the lens, skin pores and sun-cracked hands visible, no retouching, editorial raw look.",
+    "preview": "For photoreal stills, Flux, Nano Banana and GPT-image respond more to concrete capture terms (camera body class, focal length, aperture, film stock, real-world imperfections) than to quality words like 8K or masterpiece, which several guides say actively degrade results.\n\nWorks best on: flux, nano banana, gpt-image, midjourney",
+    "coverUrl": "/prompts/covers/73-camera-and-stock-realism-stack.jpg",
+    "tags": [
+      "Film look",
+      "film stock",
+      "photorealism",
+      "lens spec",
+      "real example"
+    ],
+    "author": "SIAMANG",
+    "createdAt": "2026-09-16",
+    "updatedAt": "2026-09-16",
+    "imageMode": "text-to-image"
+  }
+]

@@ -1,0 +1,14 @@
+node_modules
+dist
+*.tsbuildinfo
+dist-web
+.env
+.env.local
+.env.*.local
+desktop/node_modules
+desktop/dist
+desktop/release
+.siamang-data
+deploy/dist
+public/timeline-editor
+.DS_Store

@@ -1,0 +1,76 @@
+{
+  "name": "siamang-desktop",
+  "productName": "SIAMANG",
+  "version": "1.9.170",
+  "description": "SIAMANG desktop app (Electron): AI creative studio for film, video, and UGC",
+  "license": "MIT",
+  "author": "SIAMANG contributors",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist": "electron-builder --win --mac",
+    "prepare-dist": "node -e \"require('fs').cpSync('../dist','dist',{recursive:true})\""
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "io.github.gabmad89.siamang",
+    "productName": "SIAMANG",
+    "artifactName": "SIAMANG-${version}-${os}-${arch}.${ext}",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "server.js",
+      "preload.js",
+      "dist/**/*",
+      "build/icon.png"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "language": "1033",
+      "shortcutName": "SIAMANG",
+      "artifactName": "SIAMANG-Setup-${version}-Windows.${ext}",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "uninstallDisplayName": "SIAMANG"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "category": "public.app-category.graphics-design",
+      "identity": null,
+      "hardenedRuntime": false,
+      "artifactName": "SIAMANG-${version}-macOS-${arch}.${ext}"
+    },
+    "publish": null
+  }
+}
